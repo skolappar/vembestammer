@@ -281,7 +281,7 @@
 
   function ratta(u) {
     S.svart = true;
-    S.stjarnorNiva++; S.stjarnorTot++;
+    if (S.fel === 0) { S.stjarnorNiva++; S.stjarnorTot++; }   // a star only for the first try
     el('stjarnText').textContent = String(S.stjarnorNiva);
     el('svarText').textContent = u.rattText;
     sag(u.rattText);

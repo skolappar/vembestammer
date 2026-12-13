@@ -139,7 +139,9 @@ button.play:active { transform: translateY(2px); }
   #fragText { font-size: 19px; }
   .svarskort { font-size: 17px; min-height: 64px; }
   #svarText { font-size: 18px; }
-  #kort { gap: 7px; }
+  #kort { gap: 7px; flex-wrap: wrap; }
+  /* four cards (level 3) do not fit in one row on a phone: two by two */
+  .svarskort:first-child:nth-last-child(4), .svarskort:first-child:nth-last-child(4) ~ .svarskort { flex: 1 1 calc(50% - 4px); }
 }
 @media (max-height: 620px) {
   #fragText { font-size: 19px; min-height: 0; }
